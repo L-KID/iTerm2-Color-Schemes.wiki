@@ -28,3 +28,13 @@ Which file types had errors? ...
 ## Errors
 
 <None>
+
+## Auto-fixes
+
+<https://clbin.com/PjhSE>
+
+<https://clbin.com/rwcbb>
+
+<https://github.com/L-KID/iTerm2-Color-Schemes/blob/coala-ci-patches/PjhSE.txt>
+
+<https://github.com/L-KID/iTerm2-Color-Schemes/blob/coala-ci-patches/rwcbb.txt>
